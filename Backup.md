@@ -1,3 +1,14 @@
+## Archivos de configuración
+Una vez que uno es usuario regular de los distintos programas en linux, es normal que se lleve a cabo una personalización de ellos, que pasa a ser fundamental para su uso. Un ejemplo de ésto es **vim** y su archivo de configuración `.vimrc`. Esta personalización se guarda en los archivos de configuración, también denominados **dotfiles**, y en la carpeta `/etc`. Una práctica interesante es hacer control de versiones de estos archivos, a forma de backup o como oportunidad de volver atrás ante modificaciones con errores. 
+
+### `\home`
+Para realizar el control de versiones de los archivos de configuración en `\home` (como `.bashrc`, `.bash_profile`, `.vimrc`, `.gitconfig`) utilizo **GNU Stow**. GNU Stow es un *symlink farm manager*, que toma distintos paquetes de software y/o datos ubicados en directorios separados en el sistema de archivos, y los hace parecer que están instalados en el mismo lugar.
+
+El repositorio con estos archivos de configuración se encuentra en [.dotfiles](https://github.com/FernandezGFG/.dotfiles).
+
+### `\etc`
+Para realizar el control de versiones de los archivos de configuración en `/etc` utilizo **etckeeper**. Etckeeper es una colección de herramientas para permitir que / etc sea almacenado en un repositorio git, mercurial, bazaar o darcs.
+
 ## Lista de paquetes instalados
 Para llevar un seguimiento de los paquetes que he instalado, no solo como una forma de backup, sino también como una forma de observar paquetes que ya no utilizo y así poder desinstalarlos, uso el siguiente comando:
 
