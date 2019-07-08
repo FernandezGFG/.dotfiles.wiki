@@ -1,0 +1,7 @@
+# Mantenimiento del sistema
+Toda la información con la que se elaboró esta wiki proviene del artículo de la ArchWiki [System maintenance](https://wiki.archlinux.org/index.php/System_maintenance). El principal objetivo es llevar a la práctica todas las recomendaciones y exponerlo con la mejor documentación posible y en español e ingles a través de este repositorio.
+
+- Comprobar errores
+- Backup
+- Actualizar del sistema
+- Limpiar el sistema de archivos
