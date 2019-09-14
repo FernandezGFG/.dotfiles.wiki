@@ -21,6 +21,7 @@ Redes (leer más): `network-manager`, `network-manager-applet`
 - Browser: `firefox`
 - PDF viewer: `mupdf`
 - Reproductor de video: `vlc`
+- Mensajería: `telegram-desktop`
 
 # Automatización de tareas: Cron
 La automatización de tareas se realiza con **cron**, un planificador de tareas basado en tiempo. La implementación de cron utilizada es `cronie`. Para su funcionamiento es necesatio habilitar el servicio asociado:
