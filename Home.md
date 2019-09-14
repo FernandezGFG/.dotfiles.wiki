@@ -1,3 +1,8 @@
+![arch-logo](https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/arch-logo.png)
+![gnu-logo](https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/gnu-logo.png)
+![i3wm-logo](https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/i3wm-logo.png)
+
+***
 # [Setup básico del sistema](https://github.com/FernandezGFG/.dotfiles/wiki/Setup-b%C3%A1sico-del-sistema)
 Para iniciar (leer más):
 `xorg-server` y `xorg-xinit`
@@ -29,7 +34,7 @@ PDF viewer: `mupdf`
 Explicar instalación y troubleshooting de MATLAB: `libselinux` y `libsepol`. Para el correcto funcionamiento de las ventanas del programa (errores en Simulink), se siguieron los pasos explicados en [esta respuesta del foro](https://www.mathworks.com/matlabcentral/answers/364551-why-is-matlab-unable-to-run-the-matlabwindow-application-on-linux#answer_288902).
 
 # Mantenimiento del sistema
-Toda la información con la que se elaboró esta wiki proviene del artículo de la ArchWiki [System maintenance](https://wiki.archlinux.org/index.php/System_maintenance). El principal objetivo es llevar a la práctica todas las recomendaciones y exponerlo con la mejor documentación posible y en español e ingles a través de este repositorio.
+Toda la información con la que se elaboró esta sección proviene del artículo de la ArchWiki [System maintenance](https://wiki.archlinux.org/index.php/System_maintenance). El principal objetivo es llevar a la práctica todas las recomendaciones y exponerlo con la mejor documentación posible y en español e ingles a través de este repositorio.
 
 - [Comprobar errores](https://github.com/FernandezGFG/.dotfiles/wiki/Comprobar-errores)
 - [Backup](https://github.com/FernandezGFG/.dotfiles/wiki/Backup)
