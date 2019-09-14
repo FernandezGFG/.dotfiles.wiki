@@ -1,6 +1,6 @@
 <div>
-<img src="https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/gnu-logo.png" width="100" align="middle" style="display:inline">
-<img src="https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/arch-logo.png" width="70" align="middle" style="display:inline">
+<img src="https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/gnu-logo.png" width="90" align="middle" style="display:inline">
+<img src="https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/arch-logo.png" width="60" align="middle" style="display:inline">
 </div>
 <h1><a href="https://github.com/FernandezGFG/.dotfiles/wiki">Home</a></h1>
 <h2><a href="https://github.com/FernandezGFG/.dotfiles/wiki#setup-b%C3%A1sico-del-sistema">Setup básico del sistema</a></h2>
