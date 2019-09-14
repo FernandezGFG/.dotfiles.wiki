@@ -24,6 +24,14 @@ Browser: `firefox`
 
 PDF viewer: `mupdf`
 
+# Automatización de tareas
+La automatización de tareas periódicas se realiza con `cronie`. Para su funcionamiento es necesatio habilitar el servicio asociado:
+
+```sh
+sudo systemctl enable cronie
+sudo systemctl start cronie
+```
+
 # Workflow
 ## MATLAB R2018a
 Explicar instalación y troubleshooting de MATLAB: `libselinux` y `libsepol`. Para el correcto funcionamiento de las ventanas del programa (errores en Simulink), se siguieron los pasos explicados en [esta respuesta del foro](https://www.mathworks.com/matlabcentral/answers/364551-why-is-matlab-unable-to-run-the-matlabwindow-application-on-linux#answer_288902).
