@@ -5,7 +5,7 @@ Como gestor de ventanas: `i3-gaps`
 
 Para poder lanzar el gestor de ventanas con comando `startx`, en archivo `.xinitrc`:
 
-```
+```sh
 exec i3
 ```
 
@@ -24,11 +24,28 @@ La solución del problema se encuentra en el artículo de la ArchWiki, [Backligh
 
 En el [archivo de configuración de i3](https://github.com/FernandezGFG/.dotfiles/blob/master/i3/.config/i3/config#L212), se configuran las teclas de brillo para funcionar correctamente con las siguientes líneas:
 
-```
+```sh
 # Backlight
 bindsym XF86MonBrightnessUp exec xbacklight -inc 10 # increase screen brightness
 bindsym XF86MonBrightnessDown exec xbacklight -dec 10 # decrease screen brightness
 ```
+
+### Problemas que pueden surgir
+El correcto funcionamiento de *xbacklight* puede comprobarse ejecutando el comando en terminal, por ejemplo, para incrementar el brillo de la pantalla:
+
+```sh
+xbacklight -inc 10
+```
+
+Si se obtiene el mensaje de error:
+
+```
+No outputs have backlight property
+```
+
+Puede que el problema sea:
+- No tener instalado el driver `xf86-video-intel`,
+- El *fast boot* o arranque rápido o inicio rápido de Windows, que suele generar problemas con el control de brillo. Por lo tanto puede llegar a corregirse si se desactiva esta característica desde Windows.
 
 *Tener en cuenta que xbacklight solo funciona con Intel.*
 
