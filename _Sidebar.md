@@ -1,11 +1,15 @@
-# [Home](https://github.com/FernandezGFG/.dotfiles/wiki)
-![logo](https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/arch-logo.png)
-## [Setup básico del sistema](https://github.com/FernandezGFG/.dotfiles/wiki#setup-b%C3%A1sico-del-sistema)
-- [Backlight del monitor: Control de brillo](https://github.com/FernandezGFG/.dotfiles/wiki#backlight-del-monitor-control-de-brillo)
-## [Workflow](https://github.com/FernandezGFG/.dotfiles/wiki#workflow)
-## [Mantenimiento del sistema](https://github.com/FernandezGFG/.dotfiles/wiki#setup-b%C3%A1sico-del-sistema)
-### [Comprobar errores](https://github.com/FernandezGFG/.dotfiles/wiki/Comprobar-errores)
-### [Backup](https://github.com/FernandezGFG/.dotfiles/wiki/Backup)
-- [Archivos de configuración](https://github.com/FernandezGFG/.dotfiles/wiki/Backup#archivos-de-configuraci%C3%B3n)
-- [Lista de paquetes instalados](https://github.com/FernandezGFG/.dotfiles/wiki/Backup#lista-de-paquetes-instalados)
-- [Base de datos de pacman](https://github.com/FernandezGFG/.dotfiles/wiki/Backup#base-de-datos-de-pacman)
+<h1><a href="https://github.com/FernandezGFG/.dotfiles/wiki">Home</a></h1>
+<img src="https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/arch-logo.png" width="100">
+<h2><a href="https://github.com/FernandezGFG/.dotfiles/wiki#setup-b%C3%A1sico-del-sistema">Setup básico del sistema</a></h2>
+<ul>
+<li><a href="https://github.com/FernandezGFG/.dotfiles/wiki#backlight-del-monitor-control-de-brillo">Backlight del monitor: Control de brillo</a></li>
+</ul>
+<h2><a href="https://github.com/FernandezGFG/.dotfiles/wiki#workflow">Workflow</a></h2>
+<h2><a href="https://github.com/FernandezGFG/.dotfiles/wiki#setup-b%C3%A1sico-del-sistema">Mantenimiento del sistema</a></h2>
+<h3><a href="https://github.com/FernandezGFG/.dotfiles/wiki/Comprobar-errores">Comprobar errores</a></h3>
+<h3><a href="https://github.com/FernandezGFG/.dotfiles/wiki/Backup">Backup</a></h3>
+<ul>
+<li><a href="https://github.com/FernandezGFG/.dotfiles/wiki/Backup#archivos-de-configuraci%C3%B3n">Archivos de configuración</a></li>
+<li><a href="https://github.com/FernandezGFG/.dotfiles/wiki/Backup#lista-de-paquetes-instalados">Lista de paquetes instalados</a></li>
+<li><a href="https://github.com/FernandezGFG/.dotfiles/wiki/Backup#base-de-datos-de-pacman">Base de datos de pacman</a></li>
+</ul>
