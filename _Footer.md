@@ -1,1 +1,1 @@
-Gonzalo G. Fernández - Facultad de Ingeniería, Universidad Nacional de Cuyo - 2019
+<a href="https://fernandezgfg.github.io/">Gonzalo G. Fernández</a> - <a href="http://ingenieria.uncuyo.edu.ar/">Facultad de Ingeniería, Universidad Nacional de Cuyo</a> - 2019
