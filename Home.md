@@ -55,6 +55,25 @@ Puede que el problema sea:
 
 Ver más en el [artículo de la ArchWiki](https://wiki.archlinux.org/index.php/Backlight).
 
+## Audio
+El control del audio se realiza con ALSA (Advanced Linux Sound Architecture) que proporciona los drivers de la tarjeta de sonido. Leer más en el artículo de la ArchWiki, [Advanced Linux Sound Architecture](https://wiki.archlinux.org/index.php/Advanced_Linux_Sound_Architecture). Por defecto, ALSA tiene los canales muteados. Se puede habilitarlos instalando el paquete `alsa-utils` y ejecutando el comando:
+
+```sh
+alsamixer
+```
+
+En el [archivo de configuración de i3](https://github.com/FernandezGFG/.dotfiles/blob/master/i3/.config/i3/config#L212), se configuran las teclas de volumen para funcionar correctamente con las siguientes líneas:
+
+```sh
+# ~/.config/i3/config
+
+# Volume
+bindsym XF86AudioMute exec amixer set Master toggle;  exec pkill  -RTMIN+10 i3blocks
+bindsym XF86AudioRaiseVolume exec amixer set Master 5%+; exec pkill  -RTMIN+10 i3blocks
+bindsym XF86AudioLowerVolume exec amixer set Master 5%-; exec pkill  -RTMIN+10 i3blocks
+```
+
+
 # Workflow
 ## MATLAB R2018a
 Explicar instalación y troubleshooting de MATLAB: `libselinux` y `libsepol`. Para el correcto funcionamiento de las ventanas del programa (errores en Simulink), se siguieron los pasos explicados en [esta respuesta del foro](https://www.mathworks.com/matlabcentral/answers/364551-why-is-matlab-unable-to-run-the-matlabwindow-application-on-linux#answer_288902).
