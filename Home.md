@@ -41,11 +41,13 @@ Para añadir una crontab, se edita ejecutando el comando:
 crontab -e
 ```
 
-Para listar todas las crontabs añadidas y guardarlas en el archivo `crontab_list.txt`
+Para listar todas las crontabs añadidas y guardarlas en el archivo `crontab_list.txt`:
 
 ```sh
 crontab -l >> crontab_list.txt
 ```
+
+El archivo sirve como un backup de los crontab utilizados.
 
 Leer más sobre cron en el artículo de la ArchWiki [Cron](https://wiki.archlinux.org/index.php/Cron).
 
