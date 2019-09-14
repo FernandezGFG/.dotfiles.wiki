@@ -1,5 +1,5 @@
+<img src="https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/arch-logo.png" width="80" align="middle">
 <h1><a href="https://github.com/FernandezGFG/.dotfiles/wiki">Home</a></h1>
-<img src="https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/arch-logo.png" width="100" align="middle">
 <h2><a href="https://github.com/FernandezGFG/.dotfiles/wiki#setup-b%C3%A1sico-del-sistema">Setup básico del sistema</a></h2>
 <ul>
 <li><a href="https://github.com/FernandezGFG/.dotfiles/wiki#backlight-del-monitor-control-de-brillo">Backlight del monitor: Control de brillo</a></li>
