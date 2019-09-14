@@ -1,4 +1,5 @@
 # [Home](https://github.com/FernandezGFG/.dotfiles/wiki)
+![logo](https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/arch-logo.png)
 ## [Setup básico del sistema](https://github.com/FernandezGFG/.dotfiles/wiki#setup-b%C3%A1sico-del-sistema)
 - [Backlight del monitor: Control de brillo](https://github.com/FernandezGFG/.dotfiles/wiki#backlight-del-monitor-control-de-brillo)
 ## [Workflow](https://github.com/FernandezGFG/.dotfiles/wiki#workflow)
