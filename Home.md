@@ -1,6 +1,26 @@
 # Setup básico del sistema
+Para iniciar (leer más):
+`xorg-server` y `xorg-xinit`
+Como gestor de ventanas: `i3-gaps`
+
+Para poder lanzar el gestor de ventanas con comando `startx`, en archivo `.xinitrc`:
+
+```
+exec i3
+```
+
+Redes (leer más): `network-manager`, `network-manager-applet`
+
+File manager: `ranger`
+
+Editor: `vim`
+
+Browser: `firefox`
+
+PDF viewer: `mupdf`
 
 # Workflow
+Explicar instalación y troubleshooting de MATLAB
 
 # Mantenimiento del sistema
 Toda la información con la que se elaboró esta wiki proviene del artículo de la ArchWiki [System maintenance](https://wiki.archlinux.org/index.php/System_maintenance). El principal objetivo es llevar a la práctica todas las recomendaciones y exponerlo con la mejor documentación posible y en español e ingles a través de este repositorio.
