@@ -20,9 +20,9 @@ Browser: `firefox`
 PDF viewer: `mupdf`
 
 ## Backlight del monitor: Control de brillo
-Recordar instalar el driver correspondiente, en este caso con el paquete `xf86-video-intel`. Una vez instalado, se puede controlar el brillo de la pantalla con `xorg-xbacklight`. 
+La solución del problema se encuentra en el artículo de la ArchWiki, [Backlight](https://wiki.archlinux.org/index.php/Backlight). Recordar instalar el driver correspondiente, en este caso con el paquete `xf86-video-intel`. Una vez instalado, se puede controlar el brillo de la pantalla con `xorg-xbacklight`. 
 
-En el archivo de configuración de i3, se configuran las teclas de volumen para funcionar correctamente con las siguientes líneas:
+En el [archivo de configuración de i3](https://github.com/FernandezGFG/.dotfiles/blob/master/i3/.config/i3/config#L212), se configuran las teclas de brillo para funcionar correctamente con las siguientes líneas:
 
 ```
 # Backlight
@@ -30,7 +30,7 @@ bindsym XF86MonBrightnessUp exec xbacklight -inc 10 # increase screen brightness
 bindsym XF86MonBrightnessDown exec xbacklight -dec 10 # decrease screen brightness
 ```
 
-*Recordar que xbacklight solo funciona con Intel.*
+*Tener en cuenta que xbacklight solo funciona con Intel.*
 
 # Workflow
 Explicar instalación y troubleshooting de MATLAB: `libselinux` y `libsepol`
