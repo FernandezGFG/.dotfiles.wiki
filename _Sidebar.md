@@ -6,6 +6,7 @@
 <h2><a href="https://github.com/FernandezGFG/.dotfiles/wiki#setup-b%C3%A1sico-del-sistema">Setup básico del sistema</a></h2>
 <ul>
 <li><a href="https://github.com/FernandezGFG/.dotfiles/wiki#backlight-del-monitor-control-de-brillo">Backlight del monitor: Control de brillo</a></li>
+<li><a href="https://github.com/FernandezGFG/.dotfiles/wiki#audio">Audio</a></li>
 </ul>
 <h2><a href="https://github.com/FernandezGFG/.dotfiles/wiki#workflow">Workflow</a></h2>
 <h2><a href="https://github.com/FernandezGFG/.dotfiles/wiki#setup-b%C3%A1sico-del-sistema">Mantenimiento del sistema</a></h2>
