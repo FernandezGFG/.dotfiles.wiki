@@ -25,7 +25,7 @@ Redes (leer más): `network-manager`, `network-manager-applet`
 
 # Automatización de tareas
 ## Scripts: `~/.local/bin/`
-- `clean-downloads`: Organizar automáticamente todos los archivos en la carpeta `~/Downloads`, moviendolos a sus respectivas carpetas según extensión. Cada vez que se realiza alguna acción, se crea un *log* que queda registrado en el archivo `~/.local/log/downloads_history.log`.
+- `cldir`: Organizar automáticamente todos los archivos de una carpeta determinada (la utilizo principalmente en la carpeta `~/Downloads`), moviendolos a sus respectivas carpetas según extensión. Cada vez que se realiza alguna acción, se crea un *log* que queda registrado en el archivo `~/.local/log/cldir_history.log`.
 
 ## Cron
 La automatización de tareas se realiza con **cron**, un planificador de tareas basado en tiempo. La implementación de cron utilizada es `cronie`. Para su funcionamiento es necesatio habilitar el servicio asociado:
