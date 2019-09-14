@@ -1,8 +1,3 @@
-![arch-logo](https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/arch-logo.png)
-![gnu-logo](https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/gnu-logo.png)
-![i3wm-logo](https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/i3wm-logo.png)
-
-***
 # [Setup básico del sistema](https://github.com/FernandezGFG/.dotfiles/wiki/Setup-b%C3%A1sico-del-sistema)
 Para iniciar (leer más):
 `xorg-server` y `xorg-xinit`
