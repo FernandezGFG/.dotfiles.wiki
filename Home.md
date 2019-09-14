@@ -47,7 +47,9 @@ Puede que el problema sea:
 - No tener instalado el driver `xf86-video-intel`,
 - El *fast boot* o arranque rápido o inicio rápido de Windows, que suele generar problemas con el control de brillo. Por lo tanto puede llegar a corregirse si se desactiva esta característica desde Windows.
 
-*Tener en cuenta que xbacklight solo funciona con Intel.*
+*Tener en cuenta que xbacklight solo funciona con Intel.* 
+
+Ver más en el [artículo de la ArchWiki](https://wiki.archlinux.org/index.php/Backlight).
 
 # Workflow
 Explicar instalación y troubleshooting de MATLAB: `libselinux` y `libsepol`
