@@ -16,21 +16,21 @@ Redes (leer más): `network-manager`, `network-manager-applet`
 - [Backlight del monitor: Control de brillo](https://github.com/FernandezGFG/.dotfiles/wiki/Setup-b%C3%A1sico-del-sistema#backlight-del-monitor-control-de-brillo)
 - [Audio](https://github.com/FernandezGFG/.dotfiles/wiki/Setup-b%C3%A1sico-del-sistema#audio)
 
-File manager: `ranger`
+- File manager: `ranger`
+- Editor: `vim`
+- Browser: `firefox`
+- PDF viewer: `mupdf`
+- Reproductor de video: `vlc`
 
-Editor: `vim`
-
-Browser: `firefox`
-
-PDF viewer: `mupdf`
-
-# Automatización de tareas
-La automatización de tareas periódicas se realiza con `cronie`. Para su funcionamiento es necesatio habilitar el servicio asociado:
+# Automatización de tareas: Cron
+La automatización de tareas se realiza con **cron**, un planificador de tareas basado en tiempo. La implementación de cron utilizada es `cronie`. Para su funcionamiento es necesatio habilitar el servicio asociado:
 
 ```sh
 sudo systemctl enable cronie
 sudo systemctl start cronie
 ```
+
+Leer más sobre cron en el artículo de la ArchWiki [Cron](https://wiki.archlinux.org/index.php/Cron).
 
 # Workflow
 ## MATLAB R2018a
