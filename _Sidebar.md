@@ -1,5 +1,5 @@
 <div>
-<img src="https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/gnu-logo.png" width="80" align="middle" style="display:inline">
+<img src="https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/gnu-logo.png" width="100" align="middle" style="display:inline">
 <img src="https://github.com/FernandezGFG/.dotfiles/blob/master/docs/imgs/arch-logo.png" width="80" align="middle" style="display:inline">
 </div>
 <h1><a href="https://github.com/FernandezGFG/.dotfiles/wiki">Home</a></h1>
