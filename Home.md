@@ -55,6 +55,9 @@ Leer más sobre cron en el artículo de la ArchWiki [Cron](https://wiki.archlinu
 ## MATLAB R2018a
 Explicar instalación y troubleshooting de MATLAB: `libselinux` y `libsepol`. Para el correcto funcionamiento de las ventanas del programa (errores en Simulink), se siguieron los pasos explicados en [esta respuesta del foro](https://www.mathworks.com/matlabcentral/answers/364551-why-is-matlab-unable-to-run-the-matlabwindow-application-on-linux#answer_288902).
 
+## LaTeX
+La distribución de LaTeX que utilizo es **TeX Live**, y para asegurarme de tener todos los paquetes, instalo `texlive-most`, es algo que me gustaría corregir, ya que este paquete contiene muchas cosas que no utilizo.
+
 ## KiCad
 
 # Mantenimiento del sistema
