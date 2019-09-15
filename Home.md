@@ -63,6 +63,8 @@ La distribución de LaTeX que utilizo es **TeX Live**, y para asegurarme de tene
 
 Cuando creo documentos en LaTeX, incorporo usualmente imagénes. Para acondicionar las imágenes o realizar capturas de pantalla, utilizo `gimp`. Me gustaría cambiar este software por otro más minimalista.
 
+Leer más sobre la distribución en el artículo de la ArchWiki [TeX Live](https://wiki.archlinux.org/index.php/TeX_Live).
+
 ## KiCad
 
 # Mantenimiento del sistema
