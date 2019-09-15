@@ -58,6 +58,8 @@ Explicar instalación y troubleshooting de MATLAB: `libselinux` y `libsepol`. Pa
 ## LaTeX
 La distribución de LaTeX que utilizo es **TeX Live**, y para asegurarme de tener todos los paquetes, instalo `texlive-most`, es algo que me gustaría corregir, ya que este paquete contiene muchas cosas que no utilizo. Para la bibliograbía **BibLaTeX**, con `biber`.
 
+Cuando creo documentos en LaTeX, incorporo usualmente imagénes. Para acondicionar las imágenes o realizar capturas de pantalla, utilizo `gimp`. Me gustaría cambiar este software por otro más minimalista.
+
 ## KiCad
 
 # Mantenimiento del sistema
