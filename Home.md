@@ -1,3 +1,6 @@
+[![Open Source Love png2](https://badges.frapsoft.com/os/v2/open-source.png?v=103)](https://github.com/ellerbrock/open-source-badges/)
+[![Ask Me Anything !](https://img.shields.io/badge/Ask%20me-anything-1abc9c.svg)](https://GitHub.com/Naereen/ama)
+
 # [Setup básico del sistema](https://github.com/FernandezGFG/.dotfiles/wiki/Setup-b%C3%A1sico-del-sistema)
 Para iniciar (leer más):
 `xorg-server` y `xorg-xinit`
