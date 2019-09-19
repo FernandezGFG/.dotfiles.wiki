@@ -18,6 +18,7 @@ Redes (leer más): `network-manager`, `network-manager-applet`
 
 - [Backlight del monitor: Control de brillo](https://github.com/FernandezGFG/.dotfiles/wiki/Setup-b%C3%A1sico-del-sistema#backlight-del-monitor-control-de-brillo)
 - [Audio](https://github.com/FernandezGFG/.dotfiles/wiki/Setup-b%C3%A1sico-del-sistema#audio)
+- Batería
 
 - File manager: `ranger`
 - Editor: `vim`
