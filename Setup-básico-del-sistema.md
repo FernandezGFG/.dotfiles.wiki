@@ -49,3 +49,5 @@ bindsym XF86AudioMute exec amixer set Master toggle;  exec pkill  -RTMIN+10 i3bl
 bindsym XF86AudioRaiseVolume exec amixer set Master 5%+; exec pkill  -RTMIN+10 i3blocks
 bindsym XF86AudioLowerVolume exec amixer set Master 5%-; exec pkill  -RTMIN+10 i3blocks
 ```
+# Batería
+Para el manejo de la batería, se utilizan los módulos de **ACPI** (Advanced Configuration and Power Interface), para lo que se instala el paquete `acpi`.
