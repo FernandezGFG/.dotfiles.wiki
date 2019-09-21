@@ -29,6 +29,7 @@ Redes (leer más): `network-manager`, `network-manager-applet`
 
 ### Utilities
 - `unzip`
+- `p7zip`
 
 # Automatización de tareas
 ## Scripts: `~/.local/bin/`
