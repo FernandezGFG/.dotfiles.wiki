@@ -19,6 +19,9 @@ Redes (leer más): `network-manager`, `network-manager-applet`
 - [Backlight del monitor: Control de brillo](https://github.com/FernandezGFG/.dotfiles/wiki/Setup-b%C3%A1sico-del-sistema#backlight-del-monitor-control-de-brillo)
 - [Audio](https://github.com/FernandezGFG/.dotfiles/wiki/Setup-b%C3%A1sico-del-sistema#audio)
 - [Batería](https://github.com/FernandezGFG/.dotfiles/wiki/Setup-b%C3%A1sico-del-sistema#bater%C3%ADa)
+- Multihead
+
+Para el manejo de multiples monitores, se utiliza `xrandr` instalando el paquete `xorg-xrandr`. **TO DO: Configuración del multihead**.
 
 - File manager: `ranger`
 - Editor: `vim`
