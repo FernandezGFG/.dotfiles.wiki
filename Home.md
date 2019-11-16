@@ -71,7 +71,7 @@ La instalación es a través del paquete `plasma`. Para poder lanzar el entorno 
 ```sh
 # ~/.xinitrc
 
-exec i3
+exec startplasma-x11
 ```
 
 ### Workflow
