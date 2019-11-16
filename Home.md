@@ -62,6 +62,24 @@ El archivo sirve como un backup de los crontab utilizados.
 
 Leer más sobre cron en el artículo de la ArchWiki [Cron](https://wiki.archlinux.org/index.php/Cron).
 
+# Interfaz de usuario
+Utilizo tanto DE (*Desktop Environment*) como WM (*Window Manager*). 
+
+## DE: KDE Plasma
+La instalación es a través del paquete `plasma`. Para poder lanzar el entorno de escritorio con comando `startx`, en archivo `.xinitrc`:
+
+```sh
+# ~/.xinitrc
+
+exec i3
+```
+
+### Workflow
+- Tareas en terminal con Konsole y Yakuake: `konsole` `yakuake`
+- Gestor de archivos con Dolphin: `Dolphin`
+- Visualización de archivos con Okular: `okular`
+- Edición de videos con Kdenlive: `kdenlive`
+
 # Workflow
 ## MATLAB R2018a
 Explicar instalación y troubleshooting de MATLAB: `libselinux` y `libsepol`. Para el correcto funcionamiento de las ventanas del programa (errores en Simulink), se siguieron los pasos explicados en [esta respuesta del foro](https://www.mathworks.com/matlabcentral/answers/364551-why-is-matlab-unable-to-run-the-matlabwindow-application-on-linux#answer_288902).
