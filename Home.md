@@ -76,7 +76,7 @@ exec startplasma-x11
 
 ### Workflow
 - Tareas en terminal con Konsole y Yakuake: `konsole` `yakuake`
-- Gestor de archivos con Dolphin: `Dolphin`
+- Gestor de archivos con Dolphin: `dolphin`
 - Visualización de archivos con Okular: `okular`
 - Edición de videos con Kdenlive: `kdenlive`
 
