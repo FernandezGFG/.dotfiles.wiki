@@ -93,6 +93,9 @@ Leer más sobre la distribución en el artículo de la ArchWiki [TeX Live](https
 
 ## KiCad
 
+## Captura  grabación de pantalla
+Resolución del "flickering" al grabar la pantalla utilizando el entorno de escritorio KDE, en la respuesta al siguiente [issue](https://github.com/vkohaupt/vokoscreen/issues/171#issuecomment-278997329).
+
 # Mantenimiento del sistema
 Toda la información con la que se elaboró esta sección proviene del artículo de la ArchWiki [System maintenance](https://wiki.archlinux.org/index.php/System_maintenance). El principal objetivo es llevar a la práctica todas las recomendaciones y exponerlo con la mejor documentación posible y en español e ingles a través de este repositorio.
 
