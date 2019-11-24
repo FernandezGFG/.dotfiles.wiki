@@ -34,6 +34,9 @@ Para el manejo de multiples monitores, se utiliza `xrandr` instalando el paquete
 - `unzip`
 - `p7zip`
 
+- `ktorrent`
+- `gwnviewer`
+
 # Automatización de tareas
 ## Scripts: `~/.local/bin/`
 - `cldir`: Organizar automáticamente todos los archivos de una carpeta determinada (la utilizo principalmente en la carpeta `~/Downloads`), moviendolos a sus respectivas carpetas según extensión. Cada vez que se realiza alguna acción, se crea un *log* que queda registrado en el archivo `~/.local/log/cldir_history.log`.
