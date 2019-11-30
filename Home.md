@@ -138,6 +138,20 @@ exec startplasma-x11
 
 # Workflow
 ## MATLAB R2018a
+La carpeta de instalación (esto es decisión personal, de hecho hay mejores directorios donde ubicarlo), es `/usr/local/MATLAB/`. El binario a ejecutar para levantar la aplicación es `/usr/local/MARLAB/R2018a/bin/matlab`. Para hacer más sencillo su ejecución, se agrega al PATH el directorio `/usr/local/MARLAB/R2018a/bin/`, por lo tanto en el archivo `.bashrc`:
+
+```sh
+# ~/.bashrc
+
+export PATH=$PATH:/usr/local/MATLAB/R2018a/bin/
+```
+
+Para poder ejecutar como usuario MATLAB desde el `home`, es necesario dar permisos de usuario a la carpeta de instalación, donde se encuentra el binario. **TO DO: Ver si solo es necesario dar permisos al binario `bin/matlab`**. Esto se realizó ejecutando:
+
+```sh
+sudo chmod +rwx -Rv /usr/local/MATLAB/
+```
+
 Explicar instalación y troubleshooting de MATLAB: `libselinux` y `libsepol`. Para el correcto funcionamiento de las ventanas del programa (errores en Simulink), se siguieron los pasos explicados en [esta respuesta del foro](https://www.mathworks.com/matlabcentral/answers/364551-why-is-matlab-unable-to-run-the-matlabwindow-application-on-linux#answer_288902).
 
 ## LaTeX
