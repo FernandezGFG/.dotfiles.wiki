@@ -66,9 +66,43 @@ El archivo sirve como un backup de los crontab utilizados.
 Leer más sobre cron en el artículo de la ArchWiki [Cron](https://wiki.archlinux.org/index.php/Cron).
 
 # Interfaz de usuario
-Utilizo tanto DE (*Desktop Environment*) como WM (*Window Manager*). 
+Utilizo tanto DE (*Desktop Environment*) como WM (*Window Manager*). Por lo tanto realizo relativamente seguidos cambios de sesión en el sistema. Para hacer ésto de forma cómoda hago uso de un display manager o login manager.
 
-## DE: KDE Plasma
+## Display manager
+Para leer más sobre el uso de *display manager*, leer el [artículo de la ArchWiki](https://wiki.archlinux.org/index.php/Display_manager#Loading_the_display_manager).
+
+En específico utilizo el display manager recomendado e instalado por default en el entorno de escritorio KDE, **SDDM** (Simple Desktop Display Manager). Viene instalado por defecto al realizar la instalación del entorno de escritorio KDE, por las dudas para su instalación se necesitan los poquetes `sddm` (principal) y `sddm-kcm` para el *KDE config module*. Para leer más sobre su instlación y configuración, leer el [artículo de la ArchWiki](https://wiki.archlinux.org/index.php/SDDM).
+
+Para empezar a utilizar el display manager solo es necesario habilitar su servicio systemd mediante el siguiente comando de terminal:
+
+```sh
+systemctl enable sddm.service
+```
+
+Recordar que se habilitará en el próximo booteo. Si se desea comenzar a utilizarlo en el momento utilizar `systemctl enable --now`.
+
+*NOTA: Este método funciona teniendo instalado el entorno de escritorio de KDE. No tengo conocimiento de que hayan problemas para un caso diferente.*
+
+### Configuración de SDDM
+El archivo con la configuración por defecto de SDDM se encuentra en `/usr/lib/sddm/sddm.conf.d/default.conf`. Para personalizar el programa, se puede crear un archivo de configuración en `/etc/sddm.conf` o un directorio en `/etc/sddm.conf.d/`.
+
+Personalmente, comencé por copiar el archivo con la configuración por defecto a `/etc/sddm.conf`.
+
+La lista de temas disponibles (se puede agregar otros), se encuentran en el directorio `/usr/share/sddm/themes/`:
+
+```sh
+ls /usr/share/sddm/themes/
+``` 
+
+Personalmente me gusta el tema *maldives*. Se puede ver una vista previa ejecutando el comando:
+
+```sh
+sddm-greeter --test-mode --theme /usr/share/sddm/themes/breeze
+```
+
+Para leer más sobre cómo configurar el display manager, el [artículo de la ArchWiki](https://wiki.archlinux.org/index.php/SDDM) en conjunto con la [entrada de sddm.conf de las Arch Manual Pages](https://jlk.fjfi.cvut.cz/arch/manpages/man/sddm.conf.5).
+
+## Desktop Environment: KDE Plasma
 La instalación es a través del paquete `plasma`. Para poder lanzar el entorno de escritorio con comando `startx`, en archivo `.xinitrc`:
 
 ```sh
