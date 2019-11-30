@@ -66,7 +66,7 @@ El archivo sirve como un backup de los crontab utilizados.
 Leer más sobre cron en el artículo de la ArchWiki [Cron](https://wiki.archlinux.org/index.php/Cron).
 
 # Interfaz de usuario
-Utilizo tanto DE (*Desktop Environment*) como WM (*Window Manager*). Por lo tanto realizo relativamente seguidos cambios de sesión en el sistema. Para hacer ésto de forma cómoda hago uso de un display manager o login manager.
+Utilizo tanto DE (*Desktop Environment*) como WM (*Window Manager*). Por lo tanto realizo relativamente seguido cambios de sesión en el sistema. Para hacer ésto de forma cómoda hago uso de un display manager o login manager.
 
 ## Display manager
 Para leer más sobre el uso de *display manager*, leer el [artículo de la ArchWiki](https://wiki.archlinux.org/index.php/Display_manager#Loading_the_display_manager).
@@ -83,6 +83,15 @@ Recordar que se habilitará en el próximo booteo. Si se desea comenzar a utiliz
 
 *NOTA: Este método funciona teniendo instalado el entorno de escritorio de KDE. No tengo conocimiento de que hayan problemas para un caso diferente.*
 
+### Sesiones: `xsessions`
+Las diferentes sesiones con las que es posible loguearse se encuentran en el directorio `/usr/share/xsessions/`, como archivos `.desktop`. Personalmente al utilizar i3 y KDE Plasma, dentro de éste se encuentran los archivos:
+
+- `i3.desktop`
+- `plasma.desktop`
+- `i3-with-shmlog.desktop` **TO DO: Es una sesión de i3 con Debug, buscar cómo se utiliza** 
+
+Estos archivos se crean aitomáticamente al instalar el entorno de escritorio o gestor de ventanas correspondiente.
+
 ### Configuración de SDDM
 El archivo con la configuración por defecto de SDDM se encuentra en `/usr/lib/sddm/sddm.conf.d/default.conf`. Para personalizar el programa, se puede crear un archivo de configuración en `/etc/sddm.conf` o un directorio en `/etc/sddm.conf.d/`.
 
@@ -97,7 +106,17 @@ ls /usr/share/sddm/themes/
 Personalmente me gusta el tema *maldives*. Se puede ver una vista previa ejecutando el comando:
 
 ```sh
-sddm-greeter --test-mode --theme /usr/share/sddm/themes/breeze
+sddm-greeter --test-mode --theme /usr/share/sddm/themes/maldives
+```
+
+Para cambiar el tema, se modifica la sección `[Theme]` en `/etc/sddm.conf`:
+
+```sh
+# /etc/sddm.conf
+
+[Theme]
+# Current theme name
+Current=/usr/share/sddm/themes/maldives
 ```
 
 Para leer más sobre cómo configurar el display manager, el [artículo de la ArchWiki](https://wiki.archlinux.org/index.php/SDDM) en conjunto con la [entrada de sddm.conf de las Arch Manual Pages](https://jlk.fjfi.cvut.cz/arch/manpages/man/sddm.conf.5).
