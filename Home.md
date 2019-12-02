@@ -136,7 +136,7 @@ exec startplasma-x11
 - Edición de videos con Kdenlive: `kdenlive`
 
 # Reproductor de video: VLC
-Para la reproducción de videos utilizo VLC. Su archivo de configuración se encuentra en [`.config/vlc/vlcrc`](https://github.com/FernandezGFG/.dotfiles/blob/master/vlc/.config/vlc/vlcrc).
+Para la reproducción de videos utilizo VLC, paquete `vlc`. Su archivo de configuración se encuentra en [`.config/vlc/vlcrc`](https://github.com/FernandezGFG/.dotfiles/blob/master/vlc/.config/vlc/vlcrc).
 
 Uno de los problemas que tuve fue el *freezing* en la reproducción de videos HD. La solución la encontré en el siguiente [artículo](https://www.vlchelp.com/stop-hd-video-from-freezing-vlc/).
 
