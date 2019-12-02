@@ -1,5 +1,3 @@
-# Mi experiencia en Python
-
 # Setup de Anaconda
 Comencé utilizando *pip para la instalación de paquetes y a gestión de entornos virtuales, pero por problemas a la hora de trabajar en proyectos con herramientas como *OpenCV*, *Jupyter notebooks* o el proyecto *robopy*, hice la transición a la distribución *Anaconda* (ver más en la [página principal de Anaconda](https://www.anaconda.com/distribution/)).
 
