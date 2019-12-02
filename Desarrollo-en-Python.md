@@ -47,7 +47,7 @@ Python 3.7.4 (default, Aug 13 2019, 20:35:49)
 Type "help", "copyright", "credits" or "license" for more information.
 ```
 
-# Activación del entorno *base* en startup
+## Activación del entorno *base* en startup
 Se puede observar que siempre que se ejecuta una terminal automáticamente se activa el entorno *base*. Personalmente no deseo estar permanentemente en dicho entorno, por lo tanto cambió su activación por defecto ejecutando lo siguiente:
 
 ```sh
