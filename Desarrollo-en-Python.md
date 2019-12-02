@@ -51,6 +51,13 @@ Se puede observar que siempre que se ejecuta una terminal automáticamente se ac
 ```sh
 $ conda config --set auto_activate_base False
 ```
+Y puede observarse (para ir llevando un registro de los archivos de configuración), que se generó en el `home` el [archivo de configuración de conda](https://github.com/FernandezGFG/.dotfiles/blob/master/python/.condarc) con lo siguiente:
+
+```sh
+# ~/.condarc
+
+auto_activate_base: false
+```
 
 De ahora en más, la activación del entorno base será mediante la ejecución del siguiente comando:
 
