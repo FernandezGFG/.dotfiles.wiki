@@ -6,7 +6,7 @@ Para el setup de *Anaconda*, me guié con el video de Corey Schafer (que por cie
 ## Dependencias
 En la documentación de Anaconda, para la [instalación en Linux](https://docs.anaconda.com/anaconda/install/linux/), se menciona una serie de dependencias a instalar. Para Arch Linux son las siguientes:
 
-```sh
+```bash
 $ pacman -S libxau libxi libxss libxtst libxcursor libxcomposite libxdamage libxfixes libxrandr libxrender mesa-libgl  alsa-lib libglvnd
 ```
 
@@ -17,7 +17,7 @@ Luego se ejecuta el script *.sh* en una terminal y se siguen los pasos aceptando
 
 Luego de la instalación, si se abre el archivo de configuración de bash, se puede observar que al final se agregó el siguiente bloque:
 
-```sh
+```bash
 # ~/.bashrc
 
 # >>> conda initialize >>> 
@@ -38,7 +38,7 @@ unset __conda_setup
 
 Donde puede observarse que se agrega al *PATH* el directorio de binarios de *Anaconda*. Para cargar esta configuración se puede abrir una nueva terminal o hacer source del archico de configuración mediante `source ~/.bashrc`, y luego ejecutar en la terminal `conda init`. Si la instalación fue exitosa, al acceder al prompt de python se debería observar algo como lo que sigue:
 
-```sh
+```bash
 (base) [user@hostname ~]$ python
 Python 3.7.4 (default, Aug 13 2019, 20:35:49) 
 [GCC 7.3.0] :: Anaconda, Inc. on linux
@@ -48,12 +48,12 @@ Type "help", "copyright", "credits" or "license" for more information.
 ## Activación del entorno *base* en startup
 Se puede observar que siempre que se ejecuta una terminal automáticamente se activa el entorno *base*. Personalmente no deseo estar permanentemente en dicho entorno, por lo tanto cambió su activación por defecto ejecutando lo siguiente:
 
-```sh
+```bash
 $ conda config --set auto_activate_base False
 ```
 Y puede observarse (para ir llevando un registro de los archivos de configuración), que se generó en el `home` el [archivo de configuración de conda](https://github.com/FernandezGFG/.dotfiles/blob/master/python/.condarc) con lo siguiente:
 
-```sh
+```bash
 # ~/.condarc
 
 auto_activate_base: false
@@ -61,12 +61,12 @@ auto_activate_base: false
 
 De ahora en más, la activación del entorno base será mediante la ejecución del siguiente comando:
 
-```sh
+```bash
 $ conda activate
 ```
 
 Y para salir de dicho entorno:
 
-```sh
+```bash
 $ conda deactivate
 ```
