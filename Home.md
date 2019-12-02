@@ -136,6 +136,9 @@ exec startplasma-x11
 - Visualización de archivos con Okular: `okular`
 - Edición de videos con Kdenlive: `kdenlive`
 
+# [Desarrollo en Python](https://github.com/FernandezGFG/.dotfiles/wiki/Desarrollo-en-Python)
+- [Setup de Anaconda](https://github.com/FernandezGFG/.dotfiles/wiki/Desarrollo-en-Python#setup-de-anaconda)
+
 # Workflow
 ## MATLAB R2018a
 La carpeta de instalación (esto es decisión personal, de hecho hay mejores directorios donde ubicarlo), es `/usr/local/MATLAB/`. El binario a ejecutar para levantar la aplicación es `/usr/local/MARLAB/R2018a/bin/matlab`. Para hacer más sencillo su ejecución, se agrega al PATH el directorio `/usr/local/MARLAB/R2018a/bin/`, por lo tanto en el archivo `.bashrc`:
