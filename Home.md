@@ -129,6 +129,11 @@ La instalación es a través del paquete `plasma`. Para poder lanzar el entorno 
 exec startplasma-x11
 ```
 
+### Lanzar aplicaciones en startup
+Por defecto KDE habilita la opción de reestablecer la sesión previa en el login. Esto causa que se lancen aplicaciones como *Telegram Desktop* y *KToorent* cada vez que el usuario se loguea. Para cambiar esta opción, en **System Settings* ir a la opción *Startup and Shutdown*, luego *Desktop Session* y en la sección *On Login* tildar el casillero "*Start with an empty session*".
+
+**TO DO: Verificar el archivo de configuración del DE**.
+
 ### Workflow
 - Tareas en terminal con Konsole y Yakuake: `konsole` `yakuake`
 - Gestor de archivos con Dolphin: `dolphin`
