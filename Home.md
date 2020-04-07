@@ -185,3 +185,6 @@ Toda la información con la que se elaboró esta sección proviene del artículo
 - [Backup](https://github.com/FernandezGFG/.dotfiles/wiki/Backup)
 - Actualizar del sistema
 - Limpiar el sistema de archivos
+
+# Seguridad
+Mi key expira el 4 de Octubre del 2020
